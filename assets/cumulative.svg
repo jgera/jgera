@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="820" viewBox="0 0 1360 820" role="img" aria-labelledby="title desc">
+<title id="title">1 merged pull request, 0 in the last 30 days.</title>
+<desc id="desc">Cumulative public merged pull requests authored by jgera outside owned repositories, grouped by repository category and plotted by merge date.</desc>
+<rect width="1360" height="820" fill="#FBF7EF"/>
+<style>text{fill:#1C1C28;font-family:Arial,Helvetica,sans-serif}.muted{fill:#6B675C}.serif{font-family:Georgia,serif;font-weight:700}.green{fill:#2F6F4F}</style>
+<text class="green" x="64" y="42" font-size="15" font-weight="700" letter-spacing="1.8">GITHUB CONTRIBUTIONS</text>
+<text class="serif" x="64" y="99" font-size="44">1 merged pull request</text>
+<text class="serif" x="64" y="151" font-size="44">0 in the last 30 days</text>
+<text class="muted" x="64" y="200" font-size="17">Cumulative merged PRs by merge date and repository category</text>
+<text class="muted" x="64" y="226" font-size="17">Public contributions by jgera outside owned repositories · Nov 10, 2018 to Dec 09, 2026 UTC</text>
+<path d="M64 247H1296" stroke="#E5DFD3"/>
+<path d="M100 650.0H1030" stroke="#E5DFD3" stroke-width="1"/>
+<text class="muted" x="84" y="655.0" font-size="16" text-anchor="end">0</text>
+<path d="M100 340.0H1030" stroke="#E5DFD3" stroke-width="1"/>
+<text class="muted" x="84" y="345.0" font-size="16" text-anchor="end">1</text>
+<polygon points="100.0,650.0 100.3,650.0 100.3,340.0 1030.0,340.0 1030.0,650.0 100.3,650.0 100.3,650.0 100.0,650.0" fill="#2F6F4F" stroke="#FBF7EF" stroke-width="1"/>
+<rect x="1088" y="322" width="12" height="12" rx="2" fill="#2F6F4F"/>
+<text class="serif" x="1112" y="338" font-size="28">1</text>
+<text x="1088" y="361" font-size="17">Software tools</text>
+<text class="serif green" x="1030" y="310" font-size="32" text-anchor="end">1</text>
+<text class="muted" x="100.0" y="687" font-size="16" text-anchor="middle">Nov 2018</text>
+<text class="muted" x="410.0" y="687" font-size="16" text-anchor="middle">Jul 2021</text>
+<text class="muted" x="720.0" y="687" font-size="16" text-anchor="middle">Mar 2024</text>
+<text class="muted" x="1030.0" y="687" font-size="16" text-anchor="middle">Dec 2026</text>
+<text class="muted" x="64" y="741" font-size="14">Source: GitHub public search · Updated 2026-12-09 UTC · 1 merged pull request</text>
+<text class="muted" x="64" y="764" font-size="14">Merge timestamps in UTC · Excludes repositories owned by jgera · Open and unmerged PRs excluded</text>
+<text class="muted" x="64" y="787" font-size="14">Categories use reviewed repository assignments; unmapped repositories appear as Other.</text>
+</svg>

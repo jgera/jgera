@@ -42,6 +42,34 @@ I work at the intersection of artificial intelligence, applied computer science,
 
 Python, MATLAB, JavaScript, TypeScript, C++, Kotlin, Django, Django REST Framework, React Native, Expo, SQLite, Zotero, and OpenXML.
 
+## Contributions
+
+<!-- contributions:start -->
+![Cumulative public merged pull requests](assets/cumulative.svg)
+
+| Metric | Count |
+| --- | ---: |
+| Public merged pull requests | 1 |
+| Merged in the last 30 days | 0 |
+| Repositories with a merged contribution | 1 |
+
+Public pull requests authored by [jgera](https://github.com/jgera) outside owned repositories. Counts use merge dates in UTC and refresh daily. Updated 2026-12-09.
+
+<details>
+<summary>Sources and categories</summary>
+
+
+| Repository | Merged PRs |
+| --- | ---: |
+| [kallqvist/skillshare-downloader](https://github.com/kallqvist/skillshare-downloader) | 1 |
+
+[View matching pull requests](https://github.com/search?q=author%3Ajgera+is%3Apr+is%3Amerged+is%3Apublic+-user%3Ajgera&type=pullrequests) · [Source data](assets/contributions.json) · [Repository categories](fields.json)
+
+Unmapped repositories appear as Other. Only publicly indexed pull requests are included.
+
+</details>
+<!-- contributions:end -->
+
 ## Public repository snapshot
 
 <!-- snapshot:start -->

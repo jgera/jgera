@@ -1,0 +1,21 @@
+{
+  "updated_utc": "2026-12-09",
+  "query": "author:jgera is:pr is:merged is:public -user:jgera",
+  "merged": 1,
+  "merged_30_days": 0,
+  "repositories": {
+    "kallqvist/skillshare-downloader": 1
+  },
+  "categories": {
+    "Software tools": 1
+  },
+  "pull_requests": [
+    {
+      "repository": "kallqvist/skillshare-downloader",
+      "number": 6,
+      "title": "Removed Special Characters in video file name from path",
+      "url": "https://github.com/kallqvist/skillshare-downloader/pull/6",
+      "merged_at": "2018-11-11T18:30:48Z"
+    }
+  ]
+}

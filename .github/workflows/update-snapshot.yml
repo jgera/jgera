@@ -1,4 +1,4 @@
-name: Update public repository snapshot
+name: Update profile charts
 
 on:
   schedule:
@@ -22,9 +22,15 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: python3 scripts/update_snapshot.py
+      - name: Verify contribution chart calculations
+        run: python3 -m unittest discover -s tests
+      - name: Refresh contribution chart
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/update_contributions.py
       - name: Commit changed snapshot
         run: |
-          git add README.md assets/languages.svg assets/snapshot.json
+          git add README.md assets/languages.svg assets/snapshot.json assets/cumulative.svg assets/contributions.json
           if git diff --cached --quiet; then
             exit 0
           fi
