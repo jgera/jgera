@@ -8,33 +8,33 @@
 <text x="28" y="100" font-size="13">Python</text>
 <rect class="track" x="164" y="85" width="514" height="21" rx="4"/>
 <rect class="bar" x="164" y="85" width="514.0" height="21" rx="4"/>
-<text x="707" y="100" text-anchor="middle" font-size="13">19</text>
+<text x="707" y="100" text-anchor="middle" font-size="13">20</text>
 <text x="28" y="136" font-size="13">Java</text>
 <rect class="track" x="164" y="121" width="514" height="21" rx="4"/>
-<rect class="bar" x="164" y="121" width="297.6" height="21" rx="4"/>
+<rect class="bar" x="164" y="121" width="282.7" height="21" rx="4"/>
 <text x="707" y="136" text-anchor="middle" font-size="13">11</text>
 <text x="28" y="172" font-size="13">MATLAB</text>
 <rect class="track" x="164" y="157" width="514" height="21" rx="4"/>
-<rect class="bar" x="164" y="157" width="216.4" height="21" rx="4"/>
+<rect class="bar" x="164" y="157" width="205.6" height="21" rx="4"/>
 <text x="707" y="172" text-anchor="middle" font-size="13">8</text>
 <text x="28" y="208" font-size="13">C++</text>
 <rect class="track" x="164" y="193" width="514" height="21" rx="4"/>
-<rect class="bar" x="164" y="193" width="135.3" height="21" rx="4"/>
+<rect class="bar" x="164" y="193" width="128.5" height="21" rx="4"/>
 <text x="707" y="208" text-anchor="middle" font-size="13">5</text>
 <text x="28" y="244" font-size="13">Jupyter Notebook</text>
 <rect class="track" x="164" y="229" width="514" height="21" rx="4"/>
-<rect class="bar" x="164" y="229" width="108.2" height="21" rx="4"/>
+<rect class="bar" x="164" y="229" width="102.8" height="21" rx="4"/>
 <text x="707" y="244" text-anchor="middle" font-size="13">4</text>
 <text x="28" y="280" font-size="13">C#</text>
 <rect class="track" x="164" y="265" width="514" height="21" rx="4"/>
-<rect class="bar" x="164" y="265" width="81.2" height="21" rx="4"/>
+<rect class="bar" x="164" y="265" width="77.1" height="21" rx="4"/>
 <text x="707" y="280" text-anchor="middle" font-size="13">3</text>
 <text x="28" y="316" font-size="13">TypeScript</text>
 <rect class="track" x="164" y="301" width="514" height="21" rx="4"/>
-<rect class="bar" x="164" y="301" width="81.2" height="21" rx="4"/>
+<rect class="bar" x="164" y="301" width="77.1" height="21" rx="4"/>
 <text x="707" y="316" text-anchor="middle" font-size="13">3</text>
 <text x="28" y="352" font-size="13">Other</text>
 <rect class="track" x="164" y="337" width="514" height="21" rx="4"/>
-<rect class="bar" x="164" y="337" width="270.5" height="21" rx="4"/>
+<rect class="bar" x="164" y="337" width="257.0" height="21" rx="4"/>
 <text x="707" y="352" text-anchor="middle" font-size="13">10</text>
 </svg>

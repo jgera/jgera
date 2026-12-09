@@ -60,7 +60,7 @@ Updated 2026-12-09 (UTC). Refreshed daily from GitHub's public repository metada
 
 | Primary language | Repositories |
 | --- | ---: |
-| Python | 19 |
+| Python | 20 |
 | Java | 11 |
 | MATLAB | 8 |
 | C++ | 5 |
