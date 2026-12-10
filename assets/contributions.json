@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-09",
+  "updated_utc": "2026-12-10",
   "query": "author:jgera is:pr is:merged is:public -user:jgera",
   "merged": 1,
   "merged_30_days": 0,
