@@ -53,7 +53,7 @@ Python, MATLAB, JavaScript, TypeScript, C++, Kotlin, Django, Django REST Framewo
 | Merged in the last 30 days | 0 |
 | Repositories with a merged contribution | 1 |
 
-Public pull requests authored by [jgera](https://github.com/jgera) outside owned repositories. Counts use merge dates in UTC and refresh daily. Updated 2026-12-10.
+Public pull requests authored by [jgera](https://github.com/jgera) outside owned repositories. Counts use merge dates in UTC and refresh daily. Updated 2026-12-11.
 
 <details>
 <summary>Sources and categories</summary>
@@ -73,7 +73,7 @@ Unmapped repositories appear as Other. Only publicly indexed pull requests are i
 ## Public repository snapshot
 
 <!-- snapshot:start -->
-Updated 2026-12-10 (UTC). Refreshed daily from GitHub's public repository metadata.
+Updated 2026-12-11 (UTC). Refreshed daily from GitHub's public repository metadata.
 
 | Metric | Count |
 | --- | ---: |
