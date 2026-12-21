@@ -35,6 +35,6 @@
 <text x="707" y="316" text-anchor="middle" font-size="13">3</text>
 <text x="28" y="352" font-size="13">Other</text>
 <rect class="track" x="164" y="337" width="514" height="21" rx="4"/>
-<rect class="bar" x="164" y="337" width="257.0" height="21" rx="4"/>
-<text x="707" y="352" text-anchor="middle" font-size="13">10</text>
+<rect class="bar" x="164" y="337" width="282.7" height="21" rx="4"/>
+<text x="707" y="352" text-anchor="middle" font-size="13">11</text>
 </svg>

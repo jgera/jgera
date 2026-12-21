@@ -53,7 +53,7 @@ Python, MATLAB, JavaScript, TypeScript, C++, Kotlin, Django, Django REST Framewo
 | Merged in the last 30 days | 0 |
 | Repositories with a merged contribution | 1 |
 
-Public pull requests authored by [jgera](https://github.com/jgera) outside owned repositories. Counts use merge dates in UTC and refresh daily. Updated 2026-12-20.
+Public pull requests authored by [jgera](https://github.com/jgera) outside owned repositories. Counts use merge dates in UTC and refresh daily. Updated 2026-12-21.
 
 <details>
 <summary>Sources and categories</summary>
@@ -73,12 +73,12 @@ Unmapped repositories appear as Other. Only publicly indexed pull requests are i
 ## Public repository snapshot
 
 <!-- snapshot:start -->
-Updated 2026-12-20 (UTC). Refreshed daily from GitHub's public repository metadata.
+Updated 2026-12-21 (UTC). Refreshed daily from GitHub's public repository metadata.
 
 | Metric | Count |
 | --- | ---: |
-| Public repositories, excluding forks | 83 |
-| Forks | 512 |
+| Public repositories, excluding forks | 84 |
+| Forks | 511 |
 | Total public repositories | 595 |
 
 ![Primary languages in public non-fork repositories](assets/languages.svg)
@@ -103,6 +103,7 @@ Updated 2026-12-20 (UTC). Refreshed daily from GitHub's public repository metada
 | Diff | 1 |
 | EJS | 1 |
 | Lua | 1 |
+| Shell | 1 |
 
 Each public non-fork repository with a detected primary language counts once. MATLAB labels are combined. These are repository counts, not lines of code or a measure of proficiency. GitHub's fork flag does not identify all imported upstream projects.
 
